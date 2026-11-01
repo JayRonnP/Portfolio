@@ -244,7 +244,7 @@ export function FeaturesSection() {
           </div>
 
           <a
-            href="https://tagpuantest.netlify.app/"
+            href="https://tagpuan.netlify.app/"
             target="_blank"
             rel="noopener noreferrer"
             className="relative w-full h-[65px] sm:h-[80px] md:h-[95px] rounded-lg border border-purple-500/40 bg-purple-950/40 hover:bg-purple-900/60 transition-all flex flex-col items-center justify-center gap-1 group/cta cursor-pointer text-center p-2"
@@ -253,7 +253,7 @@ export function FeaturesSection() {
               <span>VISIT LIVE SITE</span>
               <ArrowUpRight className="w-4 h-4 text-purple-400 group-hover/cta:translate-x-0.5 group-hover/cta:-translate-y-0.5 transition-transform" />
             </div>
-            <span className="text-[8px] sm:text-[9px] font-mono text-purple-300/80">tagpuantest.netlify.app</span>
+            <span className="text-[8px] sm:text-[9px] font-mono text-purple-300/80">tagpuan.netlify.app</span>
           </a>
         </motion.div>
 
