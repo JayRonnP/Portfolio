@@ -41,7 +41,7 @@ export default function Hero() {
                         </div>
                         <div className="block max-w-3xl text-[clamp(1rem,3vw,2rem)] font-extrabold leading-[1.1] tracking-tight text-purple-400">
                             <FoldText
-                                text="Aspiring Web Marketing Specialist"
+                                text="Web Marketing Specialist"
                                 splitBy="word"
                                 hinge="top"
                                 trigger="scroll"
